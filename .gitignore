@@ -5,9 +5,6 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
-# generated / personal data (regenerate with scripts/generate_synthetic_data.py)
-data/*.csv
-data/test_uploads/
 
 # per-user demo data and logins
 data/users/

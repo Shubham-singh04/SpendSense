@@ -1,0 +1,4 @@
+transaction_id,date,description,category,type,amount
+L001,2026-10-03,Café Coffee Day,Food,expense,240.00
+L002,2026-10-04,Crêpe house dinner,Food,expense,780.00
+L003,2026-10-01,Monthly salary credit,Salary,income,65000.00

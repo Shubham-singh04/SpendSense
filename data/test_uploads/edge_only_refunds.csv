@@ -1,0 +1,13 @@
+transaction_id,date,description,category,type,amount
+R0001,2024-11-03,Swiggy refund,Food,refund,378.79
+R0002,2024-11-10,Amazon refund,Shopping,refund,1830.14
+R0003,2024-11-23,Swiggy refund,Food,refund,798.77
+R0004,2024-12-19,Amazon refund,Shopping,refund,778.23
+R0005,2025-02-15,Flipkart refund,Shopping,refund,862.94
+R0006,2025-03-12,Myntra refund,Shopping,refund,1650.00
+R0007,2025-04-24,Flipkart refund,Shopping,refund,604.28
+R0008,2025-05-22,Myntra refund,Shopping,refund,348.57
+R0009,2025-06-30,Swiggy refund,Food,refund,600.39
+R0010,2025-11-06,Myntra refund,Shopping,refund,1581.22
+R0011,2026-02-08,Myntra refund,Shopping,refund,241.11
+R0012,2026-03-09,Swiggy refund,Food,refund,300.95

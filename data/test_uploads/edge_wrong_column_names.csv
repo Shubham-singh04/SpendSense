@@ -1,0 +1,31 @@
+Txn Ref,Txn Date,Narration,Group,Dr/Cr,Amount (INR)
+C0001,2026-10-01,Monthly salary credit,Salary,income,65000.00
+C0002,2026-10-01,House rent,Bills,expense,15000.00
+C0003,2026-10-01,BigBasket grocery,Food,expense,842.33
+C0004,2026-10-02,IndiGo flight ticket,Travel,expense,14740.11
+C0005,2026-10-03,RedBus ticket,Travel,expense,1787.04
+C0006,2026-10-03,BookMyShow movie tickets,Entertainment,expense,489.64
+C0007,2026-10-04,Swiggy order,Food,expense,433.77
+C0008,2026-10-04,Rapido bike taxi,Travel,expense,109.63
+C0009,2026-10-05,Airtel broadband bill,Bills,expense,799.00
+C0010,2026-10-05,BookMyShow movie tickets,Entertainment,expense,510.69
+C0011,2026-10-07,Zomato order,Food,expense,496.89
+C0012,2026-10-08,Jio mobile recharge,Bills,expense,349.00
+C0013,2026-10-08,Zomato order,Food,expense,426.00
+C0014,2026-10-08,DMart grocery,Food,expense,1723.97
+C0015,2026-10-09,Swiggy order,Food,expense,240.54
+C0016,2026-10-12,Swiggy order,Food,expense,333.90
+C0017,2026-10-12,IRCTC train ticket,Travel,expense,1033.59
+C0018,2026-10-13,BESCOM electricity bill,Bills,expense,1237.67
+C0019,2026-10-13,Zomato order,Food,expense,254.51
+C0020,2026-10-15,Netflix subscription,Entertainment,expense,199.00
+C0021,2026-10-15,Flipkart order,Shopping,expense,2253.99
+C0022,2026-10-15,Laundry service,Other,expense,365.19
+C0023,2026-10-17,DMart grocery,Food,expense,1985.02
+C0024,2026-10-18,Indane gas cylinder,Bills,expense,950.00
+C0025,2026-10-18,Swiggy order,Food,expense,474.26
+C0026,2026-10-18,Swiggy order,Food,expense,165.71
+C0027,2026-10-20,Spotify subscription,Entertainment,expense,119.00
+C0028,2026-10-20,Chai and snacks,Food,expense,83.56
+C0029,2026-10-21,IndiGo flight ticket,Travel,expense,6413.97
+C0030,2026-10-21,Amazon order,Shopping,expense,1529.27

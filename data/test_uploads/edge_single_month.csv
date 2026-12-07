@@ -1,0 +1,42 @@
+transaction_id,date,description,category,type,amount
+O0001,2026-10-01,Monthly salary credit,Salary,income,65000.00
+O0002,2026-10-01,House rent,Bills,expense,15000.00
+O0003,2026-10-01,BigBasket grocery,Food,expense,842.33
+O0004,2026-10-02,IndiGo flight ticket,Travel,expense,14740.11
+O0005,2026-10-03,RedBus ticket,Travel,expense,1787.04
+O0006,2026-10-03,BookMyShow movie tickets,Entertainment,expense,489.64
+O0007,2026-10-04,Swiggy order,Food,expense,433.77
+O0008,2026-10-04,Rapido bike taxi,Travel,expense,109.63
+O0009,2026-10-05,Airtel broadband bill,Bills,expense,799.00
+O0010,2026-10-05,BookMyShow movie tickets,Entertainment,expense,510.69
+O0011,2026-10-07,Zomato order,Food,expense,496.89
+O0012,2026-10-08,Jio mobile recharge,Bills,expense,349.00
+O0013,2026-10-08,Zomato order,Food,expense,426.00
+O0014,2026-10-08,DMart grocery,Food,expense,1723.97
+O0015,2026-10-09,Swiggy order,Food,expense,240.54
+O0016,2026-10-12,Swiggy order,Food,expense,333.90
+O0017,2026-10-12,IRCTC train ticket,Travel,expense,1033.59
+O0018,2026-10-13,BESCOM electricity bill,Bills,expense,1237.67
+O0019,2026-10-13,Zomato order,Food,expense,254.51
+O0020,2026-10-15,Netflix subscription,Entertainment,expense,199.00
+O0021,2026-10-15,Flipkart order,Shopping,expense,2253.99
+O0022,2026-10-15,Laundry service,Other,expense,365.19
+O0023,2026-10-17,DMart grocery,Food,expense,1985.02
+O0024,2026-10-18,Indane gas cylinder,Bills,expense,950.00
+O0025,2026-10-18,Swiggy order,Food,expense,474.26
+O0026,2026-10-18,Swiggy order,Food,expense,165.71
+O0027,2026-10-20,Spotify subscription,Entertainment,expense,119.00
+O0028,2026-10-20,Chai and snacks,Food,expense,83.56
+O0029,2026-10-21,IndiGo flight ticket,Travel,expense,6413.97
+O0030,2026-10-21,Amazon order,Shopping,expense,1529.27
+O0031,2026-10-21,PVR Cinemas,Entertainment,expense,713.70
+O0032,2026-10-21,Practo consultation,Healthcare,expense,844.86
+O0033,2026-10-22,Amazon order,Shopping,expense,500.79
+O0034,2026-10-22,IRCTC refund,Travel,refund,661.61
+O0035,2026-10-23,Rapido bike taxi,Travel,expense,244.05
+O0036,2026-10-24,Cafe Coffee Day,Food,expense,372.70
+O0037,2026-10-25,BigBasket grocery,Food,expense,824.45
+O0038,2026-10-27,Amazon order,Shopping,expense,3811.85
+O0039,2026-10-30,Zomato order,Food,expense,323.79
+O0040,2026-10-31,Amazon order,Shopping,expense,787.53
+O0041,2026-10-31,BookMyShow movie tickets,Entertainment,expense,621.43

@@ -1,0 +1,81 @@
+transaction_id,date,description,category,type,amount
+T0961,2026-09-01,Monthly salary credit,Salary,income,65000.00
+T0962,2026-09-01,House rent,Bills,expense,15000.00
+T0963,2026-09-02,Zomato order,Food,expense,154.24
+T0964,2026-09-02,Local grocery store,Food,expense,438.75
+T0965,2026-09-02,Ajio order,Shopping,expense,886.45
+T0966,2026-09-03,Swiggy order,Food,expense,194.01
+T0967,2026-09-04,Cafe Coffee Day,Food,expense,294.15
+T0968,2026-09-04,Namma Metro recharge,Travel,expense,510.24
+T0969,2026-09-05,Airtel broadband bill,Bills,expense,799.00
+T0970,2026-09-06,Chai and snacks,Food,expense,25.47
+T0971,2026-09-06,Amazon books,Education,expense,247.26
+T0972,2026-09-07,BigBasket grocery,Food,expense,779.00
+T0973,2026-09-07,Uber ride,Travel,expense,283.87
+T0974,2026-09-07,Uber ride,Travel,expense,144.88
+T0975,2026-09-08,Jio mobile recharge,Bills,expense,349.00
+T0976,2026-09-08,Uber ride,Travel,expense,437.19
+T0977,2026-09-09,Flipkart refund,Shopping,refund,3401.34
+T0978,2026-09-11,Uber ride,Travel,expense,284.44
+T0979,2026-09-12,BESCOM electricity bill,Bills,expense,1237.47
+T0980,2026-09-14,Rapido bike taxi,Travel,expense,63.98
+T0981,2026-09-14,Salon haircut,Other,expense,475.55
+T0982,2026-09-15,Netflix subscription,Entertainment,expense,199.00
+T0983,2026-09-17,Rapido bike taxi,Travel,expense,76.61
+T0984,2026-09-17,ATM cash withdrawal,Other,expense,3022.26
+T0985,2026-09-18,Namma Metro recharge,Travel,expense,447.37
+T0986,2026-09-18,Uber ride,Travel,expense,106.96
+T0987,2026-09-20,Spotify subscription,Entertainment,expense,119.00
+T0988,2026-09-20,Chai and snacks,Food,expense,117.19
+T0989,2026-09-20,Dominos Pizza,Food,expense,559.83
+T0990,2026-09-21,HP petrol pump,Travel,expense,2836.89
+T0991,2026-09-24,Chai and snacks,Food,expense,131.00
+T0992,2026-09-24,Ola ride,Travel,expense,392.95
+T0993,2026-09-25,Swiggy order,Food,expense,311.01
+T0994,2026-09-26,Zomato order,Food,expense,143.96
+T0995,2026-09-27,Practo consultation,Healthcare,expense,779.40
+T0996,2026-09-28,Restaurant dinner,Food,expense,791.23
+T0997,2026-09-29,Ola ride,Travel,expense,552.39
+T0998,2026-09-29,Laundry service,Other,expense,202.66
+T0999,2026-09-30,HP petrol pump,Travel,expense,1020.71
+T1000,2026-10-01,Monthly salary credit,Salary,income,65000.00
+T1001,2026-10-01,House rent,Bills,expense,15000.00
+T1002,2026-10-01,BigBasket grocery,Food,expense,842.33
+T1003,2026-10-02,IndiGo flight ticket,Travel,expense,14740.11
+T1004,2026-10-03,RedBus ticket,Travel,expense,1787.04
+T1005,2026-10-03,BookMyShow movie tickets,Entertainment,expense,489.64
+T1006,2026-10-04,Swiggy order,Food,expense,433.77
+T1007,2026-10-04,Rapido bike taxi,Travel,expense,109.63
+T1008,2026-10-05,Airtel broadband bill,Bills,expense,799.00
+T1009,2026-10-05,BookMyShow movie tickets,Entertainment,expense,510.69
+T1010,2026-10-07,Zomato order,Food,expense,496.89
+T1011,2026-10-08,Jio mobile recharge,Bills,expense,349.00
+T1012,2026-10-08,Zomato order,Food,expense,426.00
+T1013,2026-10-08,DMart grocery,Food,expense,1723.97
+T1014,2026-10-09,Swiggy order,Food,expense,240.54
+T1015,2026-10-12,Swiggy order,Food,expense,333.90
+T1016,2026-10-12,IRCTC train ticket,Travel,expense,1033.59
+T1017,2026-10-13,BESCOM electricity bill,Bills,expense,1237.67
+T1018,2026-10-13,Zomato order,Food,expense,254.51
+T1019,2026-10-15,Netflix subscription,Entertainment,expense,199.00
+T1020,2026-10-15,Flipkart order,Shopping,expense,2253.99
+T1021,2026-10-15,Laundry service,Other,expense,365.19
+T1022,2026-10-17,DMart grocery,Food,expense,1985.02
+T1023,2026-10-18,Indane gas cylinder,Bills,expense,950.00
+T1024,2026-10-18,Swiggy order,Food,expense,474.26
+T1025,2026-10-18,Swiggy order,Food,expense,165.71
+T1026,2026-10-20,Spotify subscription,Entertainment,expense,119.00
+T1027,2026-10-20,Chai and snacks,Food,expense,83.56
+T1028,2026-10-21,IndiGo flight ticket,Travel,expense,6413.97
+T1029,2026-10-21,Amazon order,Shopping,expense,1529.27
+T1030,2026-10-21,PVR Cinemas,Entertainment,expense,713.70
+T1031,2026-10-21,Practo consultation,Healthcare,expense,844.86
+T1032,2026-10-22,Amazon order,Shopping,expense,500.79
+T1033,2026-10-22,IRCTC refund,Travel,refund,661.61
+T1034,2026-10-23,Rapido bike taxi,Travel,expense,244.05
+T1035,2026-10-24,Cafe Coffee Day,Food,expense,372.70
+T1036,2026-10-25,BigBasket grocery,Food,expense,824.45
+T1037,2026-10-27,Amazon order,Shopping,expense,3811.85
+T1038,2026-10-30,Zomato order,Food,expense,323.79
+T1039,2026-10-31,Amazon order,Shopping,expense,787.53
+T1040,2026-10-31,BookMyShow movie tickets,Entertainment,expense,621.43

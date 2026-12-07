@@ -1,0 +1,130 @@
+transaction_id,date,description,category,type,amount
+S0001,2026-08-01,Monthly salary credit,Salary,income,65000.00
+S0002,2026-08-01,House rent,Bills,expense,15000.00
+S0003,2026-08-01,Ola ride,Travel,expense,306.67
+S0004,2026-08-01,Namma Metro recharge,Travel,expense,596.57
+S0005,2026-08-02,Zomato order,Food,expense,945.57
+S0006,2026-08-05,Airtel broadband bill,Bills,expense,799.00
+S0007,2026-08-06,Ola ride,Travel,expense,230.14
+S0008,2026-08-07,Zomato order,Food,expense,630.49
+S0009,2026-08-07,ATM cash withdrawal,Other,expense,1440.91
+S0010,2026-08-08,Jio mobile recharge,Bills,expense,349.00
+S0011,2026-08-08,BigBasket grocery,Food,expense,1218.55
+S0012,2026-08-08,Myntra order,Shopping,expense,5954.37
+S0013,2026-08-11,Zomato order,Food,expense,425.75
+S0014,2026-08-11,BigBasket grocery,Food,expense,1370.35
+S0015,2026-08-13,Cafe Coffee Day,Food,expense,188.57
+S0016,2026-08-13,HP petrol pump,Travel,expense,858.50
+S0017,2026-08-13,Gift for friend,Other,expense,1274.61
+S0018,2026-08-14,BESCOM electricity bill,Bills,expense,1615.05
+S0019,2026-08-14,Chai and snacks,Food,expense,189.71
+S0020,2026-08-15,Netflix subscription,Entertainment,expense,199.00
+S0021,2026-08-15,Restaurant dinner,Food,expense,432.27
+S0022,2026-08-15,Local grocery store,Food,expense,201.37
+S0023,2026-08-15,Swiggy order,Food,expense,175.81
+S0024,2026-08-16,Chai and snacks,Food,expense,67.26
+S0025,2026-08-16,Local grocery store,Food,expense,372.12
+S0026,2026-08-16,DMart grocery,Food,expense,1068.20
+S0027,2026-08-17,IndiGo flight ticket,Travel,expense,10674.85
+S0028,2026-08-18,Indane gas cylinder,Bills,expense,950.00
+S0029,2026-08-18,Zomato order,Food,expense,566.26
+S0030,2026-08-18,Cafe Coffee Day,Food,expense,231.80
+S0031,2026-08-18,Chai and snacks,Food,expense,89.73
+S0032,2026-08-20,Spotify subscription,Entertainment,expense,119.00
+S0033,2026-08-20,Swiggy order,Food,expense,278.10
+S0034,2026-08-20,Restaurant dinner,Food,expense,712.25
+S0035,2026-08-21,Local grocery store,Food,expense,525.29
+S0036,2026-08-21,HP petrol pump,Travel,expense,944.34
+S0037,2026-08-21,Stationery shop,Education,expense,120.26
+S0038,2026-08-23,Uber ride,Travel,expense,172.83
+S0039,2026-08-24,Cafe Coffee Day,Food,expense,328.86
+S0040,2026-08-25,HP petrol pump,Travel,expense,1292.18
+S0041,2026-08-25,Rapido bike taxi,Travel,expense,84.58
+S0042,2026-08-26,Zomato order,Food,expense,648.52
+S0043,2026-08-27,Swiggy order,Food,expense,250.54
+S0044,2026-08-27,Amazon order,Shopping,expense,1568.68
+S0045,2026-08-28,Chai and snacks,Food,expense,119.08
+S0046,2026-08-29,Restaurant dinner,Food,expense,395.66
+S0047,2026-08-30,Chai and snacks,Food,expense,81.49
+S0048,2026-08-30,Ola ride,Travel,expense,220.59
+S0049,2026-08-31,Amazon order,Shopping,expense,1379.85
+S0050,2026-09-01,Monthly salary credit,Salary,income,65000.00
+S0051,2026-09-01,House rent,Bills,expense,15000.00
+S0052,2026-09-02,Zomato order,Food,expense,154.24
+S0053,2026-09-02,Local grocery store,Food,expense,438.75
+S0054,2026-09-02,Ajio order,Shopping,expense,886.45
+S0055,2026-09-03,Swiggy order,Food,expense,194.01
+S0056,2026-09-04,Cafe Coffee Day,Food,expense,294.15
+S0057,2026-09-04,Namma Metro recharge,Travel,expense,510.24
+S0058,2026-09-05,Airtel broadband bill,Bills,expense,799.00
+S0059,2026-09-06,Chai and snacks,Food,expense,25.47
+S0060,2026-09-06,Amazon books,Education,expense,247.26
+S0061,2026-09-07,BigBasket grocery,Food,expense,779.00
+S0062,2026-09-07,Uber ride,Travel,expense,283.87
+S0063,2026-09-07,Uber ride,Travel,expense,144.88
+S0064,2026-09-08,Jio mobile recharge,Bills,expense,349.00
+S0065,2026-09-08,Uber ride,Travel,expense,437.19
+S0066,2026-09-09,Flipkart refund,Shopping,refund,3401.34
+S0067,2026-09-11,Uber ride,Travel,expense,284.44
+S0068,2026-09-12,BESCOM electricity bill,Bills,expense,1237.47
+S0069,2026-09-14,Rapido bike taxi,Travel,expense,63.98
+S0070,2026-09-14,Salon haircut,Other,expense,475.55
+S0071,2026-09-15,Netflix subscription,Entertainment,expense,199.00
+S0072,2026-09-17,Rapido bike taxi,Travel,expense,76.61
+S0073,2026-09-17,ATM cash withdrawal,Other,expense,3022.26
+S0074,2026-09-18,Namma Metro recharge,Travel,expense,447.37
+S0075,2026-09-18,Uber ride,Travel,expense,106.96
+S0076,2026-09-20,Spotify subscription,Entertainment,expense,119.00
+S0077,2026-09-20,Chai and snacks,Food,expense,117.19
+S0078,2026-09-20,Dominos Pizza,Food,expense,559.83
+S0079,2026-09-21,HP petrol pump,Travel,expense,2836.89
+S0080,2026-09-24,Chai and snacks,Food,expense,131.00
+S0081,2026-09-24,Ola ride,Travel,expense,392.95
+S0082,2026-09-25,Swiggy order,Food,expense,311.01
+S0083,2026-09-26,Zomato order,Food,expense,143.96
+S0084,2026-09-27,Practo consultation,Healthcare,expense,779.40
+S0085,2026-09-28,Restaurant dinner,Food,expense,791.23
+S0086,2026-09-29,Ola ride,Travel,expense,552.39
+S0087,2026-09-29,Laundry service,Other,expense,202.66
+S0088,2026-09-30,HP petrol pump,Travel,expense,1020.71
+S0089,2026-10-01,Monthly salary credit,Salary,income,65000.00
+S0090,2026-10-01,House rent,Bills,expense,15000.00
+S0091,2026-10-01,BigBasket grocery,Food,expense,842.33
+S0092,2026-10-02,IndiGo flight ticket,Travel,expense,14740.11
+S0093,2026-10-03,RedBus ticket,Travel,expense,1787.04
+S0094,2026-10-03,BookMyShow movie tickets,Entertainment,expense,489.64
+S0095,2026-10-04,Swiggy order,Food,expense,433.77
+S0096,2026-10-04,Rapido bike taxi,Travel,expense,109.63
+S0097,2026-10-05,Airtel broadband bill,Bills,expense,799.00
+S0098,2026-10-05,BookMyShow movie tickets,Entertainment,expense,510.69
+S0099,2026-10-07,Zomato order,Food,expense,496.89
+S0100,2026-10-08,Jio mobile recharge,Bills,expense,349.00
+S0101,2026-10-08,Zomato order,Food,expense,426.00
+S0102,2026-10-08,DMart grocery,Food,expense,1723.97
+S0103,2026-10-09,Swiggy order,Food,expense,240.54
+S0104,2026-10-12,Swiggy order,Food,expense,333.90
+S0105,2026-10-12,IRCTC train ticket,Travel,expense,1033.59
+S0106,2026-10-13,BESCOM electricity bill,Bills,expense,1237.67
+S0107,2026-10-13,Zomato order,Food,expense,254.51
+S0108,2026-10-15,Netflix subscription,Entertainment,expense,199.00
+S0109,2026-10-15,Flipkart order,Shopping,expense,2253.99
+S0110,2026-10-15,Laundry service,Other,expense,365.19
+S0111,2026-10-17,DMart grocery,Food,expense,1985.02
+S0112,2026-10-18,Indane gas cylinder,Bills,expense,950.00
+S0113,2026-10-18,Swiggy order,Food,expense,474.26
+S0114,2026-10-18,Swiggy order,Food,expense,165.71
+S0115,2026-10-20,Spotify subscription,Entertainment,expense,119.00
+S0116,2026-10-20,Chai and snacks,Food,expense,83.56
+S0117,2026-10-21,IndiGo flight ticket,Travel,expense,6413.97
+S0118,2026-10-21,Amazon order,Shopping,expense,1529.27
+S0119,2026-10-21,PVR Cinemas,Entertainment,expense,713.70
+S0120,2026-10-21,Practo consultation,Healthcare,expense,844.86
+S0121,2026-10-22,Amazon order,Shopping,expense,500.79
+S0122,2026-10-22,IRCTC refund,Travel,refund,661.61
+S0123,2026-10-23,Rapido bike taxi,Travel,expense,244.05
+S0124,2026-10-24,Cafe Coffee Day,Food,expense,372.70
+S0125,2026-10-25,BigBasket grocery,Food,expense,824.45
+S0126,2026-10-27,Amazon order,Shopping,expense,3811.85
+S0127,2026-10-30,Zomato order,Food,expense,323.79
+S0128,2026-10-31,Amazon order,Shopping,expense,787.53
+S0129,2026-10-31,BookMyShow movie tickets,Entertainment,expense,621.43

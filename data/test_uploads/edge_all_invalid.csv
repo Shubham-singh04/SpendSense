@@ -1,0 +1,8 @@
+transaction_id,date,description,category,type,amount
+X001,not a date,Bad date,Food,expense,100
+X002,2026-02-30,Impossible date,Food,expense,100
+X003,2026-10-02,Text amount,Food,expense,abc
+X004,2026-10-03,Zero amount,Food,expense,0
+X005,2026-10-04,Negative amount,Food,expense,-100
+X006,2026-10-05,Unknown type,Food,transfer,100
+,2026-10-06,Missing id,Food,expense,100
