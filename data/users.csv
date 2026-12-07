@@ -1,0 +1,7 @@
+username,display_name,salt,password_hash,profile
+arjun,Arjun Mehta,8a2dcdc11459b40549481230fc486066,ad45296f85de5a20a56e3e73ccdf081ed8a8ac4ed429c459b0616230856ed7ef,"Software engineer, steady salary. 24 months. Deliberately dirty file (rejected rows, planted purchases)"
+priya,Priya Nair,e7b4b14a7ce567a0fdb8494e551a4102,13a24332781b708e73dc9ea9eb73fec96b36afd7d05fd0bda02473ab0ebc367b,"Senior analyst, high income, high dining and travel. 24 months"
+rahul,Rahul Verma,5086836a38b0acc2b7a97593a9562a1a,ed74ec12846a7aa1ed3e6ad71fa43f82909dc83eb7757a58c407e0a31a486427,"Student on a stipend plus freelance gigs, tight budget, savings often near zero. 24 months"
+ananya,Ananya Iyer,c010b56f05e7eea98c99abf82779b112,e8ba82efd2dcc9980877d032e1b5deea1fbce6ab0f6ea8dd1fae7979a3e597da,"Family household, high income, big bills, healthcare and education. 24 months"
+kiran,Kiran Rao,fccefa46c687269604377cfddfb580a4,180b7d97f8d543b8b7bd025ac37fcb8573c5e8e77a2a8ec745358b7623a38193,"Recently joined: 8 complete months, so only a baseline forecast is allowed"
+meera,Meera Das,fd04ee66532f265a8a8fdd5757bd74a0,ac7cf11c11ef6775cd93c7da9a74594cd0b2884937d4a53103d12e16d5889f2b,"Brand-new user: 2 complete months, so the forecast page refuses to forecast"

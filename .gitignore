@@ -6,6 +6,3 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 
-# per-user demo data and logins
-data/users/
-data/users.csv
